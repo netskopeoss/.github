@@ -1,0 +1,6 @@
+Netskope Open Source Software Disclaimer
+======================================
+
+The software available in this repository is intended for community use and collaboration under the identified license and is provided "as is". These projects are maintained by the community and individual contributors, and may be modified or discontinued at any time without notice. Netskope provides no warranties regarding the software, and will not be liable for any use in connection with Netskope subscription services. The software is not a part of an official Netskope product offering or subscription agreement, and is not supported by Netskope Technical Support. Support tickets cannot be opened for the software in this repository. You are responsible for ensuring that your use of the software complies with your organization’s policies and any applicable legal or regulatory requirements.
+
+Netskope official product documentation and supported software is made available through the [Netskope Support Portal](https://support.netskope.com/).
